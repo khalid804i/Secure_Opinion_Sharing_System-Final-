@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Secure Opinion Sharing</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="sidebar">
+<h2>Secure OPS</h2>
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#">Encrypt</a></li>
+<li><a href="#">Decrypt</a></li>
+<li><a href="#">About</a></li>
+</ul>
+</div>
+<div class="main">
+<h1>Secure Opinion Sharing</h1>
+<form method="post">
+<textarea name="message" placeholder="Enter your opinion" required></textarea>
+<input name="key" placeholder="Enter key" required>
+<select name="cipher">
+<option value="caesar">Caesar</option>
+<option value="vigenere">Vigenère</option>
+<option value="aes">AES</option>
+</select>
+<button type="submit" name="action" value="encrypt">Encrypt</button>
+<button type="submit" name="action" value="decrypt">Decrypt</button>
+</form>
+{% if encrypted %}<p><b>Encrypted:</b> {{ encrypted }}</p>{% endif %}
+{% if decrypted %}<p><b>Decrypted:</b> {{ decrypted }}</p>{% endif %}
+</div>
+</body>
+</html>

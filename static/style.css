@@ -1,0 +1,10 @@
+body { margin:0; font-family: Arial, sans-serif; background:#f4f6f8; }
+.sidebar { width:200px; background:#2c3e50; color:white; height:100vh; position:fixed; padding:20px;}
+.sidebar h2 { text-align:center; }
+.sidebar ul { list-style:none; padding:0; }
+.sidebar ul li { padding:10px 0; }
+.sidebar ul li a { color:white; text-decoration:none; }
+.main { margin-left:220px; padding:20px; }
+textarea, input, select { width:100%; padding:10px; margin:10px 0; }
+button { padding:10px 20px; margin-right:10px; cursor:pointer; background:#007bff; color:white; border:none; }
+button[name="action"][value="decrypt"] { background: #28a745; }
